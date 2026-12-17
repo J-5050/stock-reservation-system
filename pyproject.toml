@@ -1,0 +1,10 @@
+[project]
+name = "ethnic-stock-reservation"
+version = "1.0.0"
+description = "Concurrency-safe stock reservation module for D2C ethnic-wear inventory"
+requires-python = ">=3.10"
+dependencies = ["tzdata>=2024.1"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
